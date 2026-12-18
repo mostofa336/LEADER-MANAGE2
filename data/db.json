@@ -1,0 +1,798 @@
+{
+  "brandName": "LEADER MANAGEMENT",
+  "domain": "leadermanagement.com",
+  "supportEmail": "support@leadermanagement.com",
+  "supportPhone": "+880 1708038157",
+  "packages": [
+    {
+      "bdOnly": true,
+      "features": [
+        "Academic & Admission",
+        "QR & Biometric Attendance",
+        "Result & Marksheet",
+        "Hifz & Sabaq Tracker",
+        "Accounts & Fees",
+        "Auto SMS Alerts"
+      ],
+      "id": 4,
+      "name": "Mini Package",
+      "nameBn": "মিনি প্যাকেজ",
+      "popular": false,
+      "price": 800,
+      "studentLimit": 100,
+      "teacherLimit": 5
+    },
+    {
+      "bdOnly": true,
+      "features": [
+        "Academic & Admission",
+        "QR & Biometric Attendance",
+        "Befaq & Custom Marksheet",
+        "Hifz 30-Juz Visual Tracker",
+        "Complete Accounting",
+        "Online Admission Portal"
+      ],
+      "id": 2,
+      "name": "Standard Package",
+      "nameBn": "স্ট্যান্ডার্ড প্যাকেজ",
+      "popular": false,
+      "price": 1700,
+      "studentLimit": 500,
+      "teacherLimit": 15
+    },
+    {
+      "bdOnly": false,
+      "features": [
+        "Unlimited All Modules",
+        "QR, Biometric & RFID",
+        "Multi-Design Result & Admit",
+        "Hifz, Sabaq & Amukhta",
+        "Payroll & Accounting",
+        "Google Drive Auto Backup"
+      ],
+      "id": 3,
+      "name": "Premium Package",
+      "nameBn": "প্রিমিয়াম প্যাকেজ",
+      "popular": true,
+      "price": 2600,
+      "studentLimit": 1000,
+      "teacherLimit": 35
+    },
+    {
+      "bdOnly": false,
+      "features": [
+        "All Premium Features",
+        "Multi-Branch Support",
+        "Custom Result Templates",
+        "Hostel & Meal Management",
+        "Library & Stock",
+        "Priority Support"
+      ],
+      "id": 9,
+      "name": "Premium Gold Package",
+      "nameBn": "প্রিমিয়াম গোল্ড প্যাকেজ",
+      "popular": false,
+      "price": 3700,
+      "studentLimit": 1000,
+      "teacherLimit": 50
+    },
+    {
+      "bdOnly": false,
+      "features": [
+        "All Gold Features",
+        "Dedicated Cloud Partition",
+        "Custom SMS Sender ID",
+        "API & Mobile App Sync",
+        "Bulk Student Import",
+        "24/7 Priority Support"
+      ],
+      "id": 10,
+      "name": "Ultra Lite Package",
+      "nameBn": "আল্ট্রা লাইট প্যাকেজ",
+      "popular": false,
+      "price": 4500,
+      "studentLimit": 2000,
+      "teacherLimit": 65
+    },
+    {
+      "bdOnly": false,
+      "features": [
+        "10,000+ Students Capacity",
+        "Custom Branding Options",
+        "All ERP Modules Unlocked",
+        "Dedicated Account Manager",
+        "Automated Backup & Audit",
+        "Lifetime Free Updates"
+      ],
+      "id": 11,
+      "name": "Ultra Gold Package",
+      "nameBn": "আল্ট্রা গোল্ড প্যাকেজ",
+      "popular": false,
+      "price": 5500,
+      "studentLimit": 5000,
+      "teacherLimit": 100
+    }
+  ],
+  "madrasas": [
+    {
+      "address": "মিরপুর-১০, ঢাকা, বাংলাদেশ",
+      "adminName": "মাওলানা আব্দুল্লাহ",
+      "adminPassword": "password123",
+      "adminUsername": "admin",
+      "country": "BD",
+      "couponCode": "",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "email": "info@leadermanagement.com",
+      "id": 1,
+      "madrasaName": "আল-ফারুক ইসলামিয়া মাদ্রাসা",
+      "packageId": 3,
+      "packageName": "Premium Package",
+      "phone": "01708038157",
+      "pricePaid": 0,
+      "referralCode": "",
+      "slug": "al-farooq",
+      "status": "active",
+      "whatsappNumber": "01708038157"
+    },
+    {
+      "address": "উত্তরা, ঢাকা, বাংলাদেশ",
+      "adminName": "মুফতি আব্দুর রহমান",
+      "adminPassword": "demo123",
+      "adminUsername": "demo",
+      "country": "BD",
+      "couponCode": "",
+      "createdAt": "2026-02-01T10:00:00.000Z",
+      "email": "demo@leadermanagement.com",
+      "id": 2,
+      "madrasaName": "দারুল কুরআন ক্যাডেট মাদ্রাসা",
+      "packageId": 2,
+      "packageName": "Standard Package",
+      "phone": "01700000000",
+      "pricePaid": 0,
+      "referralCode": "",
+      "slug": "darul-quran",
+      "status": "active",
+      "whatsappNumber": "01700000000"
+    },
+    {
+      "address": "bangladesh",
+      "adminName": "Leader",
+      "adminPassword": "leader",
+      "adminUsername": "leader",
+      "country": "BD",
+      "couponCode": "",
+      "createdAt": "2026-12-14T12:18:29.022Z",
+      "email": "leader@gmail.com",
+      "id": 3,
+      "madrasaName": "ইসলামি",
+      "packageId": 3,
+      "packageName": "Premium Package",
+      "phone": "01912345678",
+      "pricePaid": 0,
+      "referralCode": "",
+      "slug": "islami",
+      "status": "active",
+      "whatsappNumber": "01912345670"
+    },
+    {
+      "address": "Bangladesh",
+      "adminName": "leader1",
+      "adminPassword": "leader1",
+      "adminUsername": "leader1",
+      "country": "BD",
+      "couponCode": "",
+      "createdAt": "2026-12-16T06:39:23.362Z",
+      "email": "i@gmail.com",
+      "id": 4,
+      "madrasaName": "ইসলামি মাদ্রাসার",
+      "packageId": 3,
+      "packageName": "Premium Package",
+      "phone": "01912343212",
+      "pricePaid": 0,
+      "referralCode": "",
+      "slug": "islamimadrasa",
+      "status": "active",
+      "whatsappNumber": "01912345676"
+    },
+    {
+      "address": "bangladesh",
+      "adminName": "leader2",
+      "adminPassword": "leader",
+      "adminUsername": "leader2",
+      "country": "BD",
+      "couponCode": "",
+      "createdAt": "2026-12-18T13:20:28.585Z",
+      "email": "ii@gmail.com",
+      "id": 5,
+      "madrasaName": "ইসলামি",
+      "packageId": 3,
+      "packageName": "Premium Package",
+      "phone": "01912345612",
+      "pricePaid": 0,
+      "referralCode": "",
+      "slug": "islami1",
+      "status": "active",
+      "whatsappNumber": "01912345679"
+    }
+  ],
+  "students": [
+    {
+      "categories": [
+        {
+          "id": 1,
+          "name_bn": "কওমী / কিতাব বিভাগ"
+        },
+        {
+          "id": 2,
+          "name_bn": "হিফজ ও তাজবীদ বিভাগ"
+        }
+      ],
+      "classNameBn": "মিশকাত জামাত",
+      "exams": [
+        {
+          "categoryId": 1,
+          "exam_name": "বার্ষিক কেন্দ্রীয় পরীক্ষা ২০২৬",
+          "id": 101,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "মিশকাতুল মাসাবীহ (১ম খণ্ড)",
+              "obtainedMarks": 94
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "মিশকাতুল মাসাবীহ (২য় খণ্ড)",
+              "obtainedMarks": 91
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "তাফসীরে জালালাইন শরীফ",
+              "obtainedMarks": 89
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "হিদায়া আখীরাইন (ফিকহ)",
+              "obtainedMarks": 86
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "নূরুল আনওয়ার (উসূলে ফিকহ)",
+              "obtainedMarks": 84
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "আরবি সাহিত্য ও ইনশা",
+              "obtainedMarks": 88
+            }
+          ],
+          "year": "2026"
+        },
+        {
+          "categoryId": 2,
+          "exam_name": "হিফজ ত্রৈমাসিক মূল্যায়ন ২০২৬",
+          "id": 102,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "সবক ও আমুক্তা (৩০ পারা)",
+              "obtainedMarks": 96
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "তাজবীদ ও মাখরাজ",
+              "obtainedMarks": 92
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "মাসনূন দোয়া ও আদব",
+              "obtainedMarks": 95
+            }
+          ],
+          "year": "2026"
+        },
+        {
+          "categoryId": 1,
+          "exam_name": "বার্ষিক পরীক্ষা ২০২৫",
+          "id": 103,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "শরহে বিকায়া",
+              "obtainedMarks": 88
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "মুখতাসারুল মাআনী",
+              "obtainedMarks": 85
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "উসূলুশ শাশী",
+              "obtainedMarks": 90
+            }
+          ],
+          "year": "2025"
+        }
+      ],
+      "fatherNameBn": "মুহাম্মাদ ইব্রাহিম খলিল",
+      "madrasaId": 1,
+      "madrasaName": "আল-ফারুক ইসলামিয়া মাদ্রাসা",
+      "nameBn": "মুহাম্মাদ আব্দুল্লাহ আল-মামুন",
+      "regNo": "2026101",
+      "rollNo": "০১",
+      "status": "active",
+      "studentId": "MM1001",
+      "years": [
+        "2026",
+        "2025"
+      ]
+    },
+    {
+      "categories": [
+        {
+          "id": 2,
+          "name_bn": "হিফজ বিভাগ"
+        }
+      ],
+      "classNameBn": "হিফজুল কুরআন (তাকমীল)",
+      "exams": [
+        {
+          "categoryId": 2,
+          "exam_name": "বার্ষিক হিফজ মুসাবাকাহ ২০২৬",
+          "id": 201,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "কুরআন মাজীদ (১-১৫ পারা)",
+              "obtainedMarks": 95
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "কুরআন মাজীদ (১৬-৩০ পারা)",
+              "obtainedMarks": 93
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "তাজবীদ ও তারতীল",
+              "obtainedMarks": 90
+            }
+          ],
+          "year": "2026"
+        }
+      ],
+      "fatherNameBn": "মাওলানা আব্দুস সালাম",
+      "madrasaId": 1,
+      "madrasaName": "আল-ফারুক ইসলামিয়া মাদ্রাসা",
+      "nameBn": "হাফেজ সাইফুল ইসলাম",
+      "regNo": "2026102",
+      "rollNo": "০৩",
+      "status": "active",
+      "studentId": "MM1002",
+      "years": [
+        "2026"
+      ]
+    },
+    {
+      "categories": [
+        {
+          "id": 1,
+          "name_bn": "কওমী / সাধারণ বিভাগ"
+        }
+      ],
+      "classNameBn": "HIFJ",
+      "exams": [
+        {
+          "categoryId": 1,
+          "exam_name": "ANNUAL EXAM 2026",
+          "id": 4762,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "QURAN",
+              "obtainedMarks": 100
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "FIKH",
+              "obtainedMarks": 90
+            }
+          ],
+          "year": "2026"
+        },
+        {
+          "categoryId": 1,
+          "exam_name": "HALF-YEARLY EXAM 2026",
+          "id": 8326,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "QURAN",
+              "obtainedMarks": 90
+            }
+          ],
+          "year": "2026"
+        }
+      ],
+      "fatherNameBn": "LDR",
+      "madrasaId": 3,
+      "madrasaName": "ইসলামি",
+      "nameBn": "Leader1",
+      "phone": "01912345678",
+      "regNo": "2026103",
+      "rollNo": "1",
+      "status": "active",
+      "studentId": "MM1003",
+      "years": [
+        "2026"
+      ]
+    },
+    {
+      "categories": [
+        {
+          "id": 1,
+          "name_bn": "কওমী / সাধারণ বিভাগ"
+        }
+      ],
+      "classNameBn": "HIFJ",
+      "exams": [
+        {
+          "categoryId": 1,
+          "exam_name": "ANNUAL EXAM 2026",
+          "id": 2242,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "জায়্যিদ (B)",
+              "nameBn": "QURAN",
+              "obtainedMarks": 60
+            },
+            {
+              "fullMarks": 100,
+              "grade": "মুমতায (A+)",
+              "nameBn": "FIKH",
+              "obtainedMarks": 90
+            }
+          ],
+          "year": "2026"
+        },
+        {
+          "categoryId": 1,
+          "exam_name": "HALF-YEARLY EXAM 2026",
+          "id": 7517,
+          "is_published": 1,
+          "subjects": [
+            {
+              "fullMarks": 100,
+              "grade": "জায়্যিদ জিদ্দান (A)",
+              "nameBn": "QURAN",
+              "obtainedMarks": 75
+            }
+          ],
+          "year": "2026"
+        }
+      ],
+      "fatherNameBn": "LDR2",
+      "madrasaId": 3,
+      "madrasaName": "ইসলামি",
+      "nameBn": "Leader2",
+      "phone": "01912343212",
+      "regNo": "2026104",
+      "rollNo": "2",
+      "status": "active",
+      "studentId": "MM1004",
+      "years": [
+        "2026"
+      ]
+    },
+    {
+      "categories": [
+        {
+          "id": 1,
+          "name_bn": "কওমী / সাধারণ বিভাগ"
+        }
+      ],
+      "classNameBn": "HIFJ",
+      "fatherNameBn": "LDR",
+      "madrasaId": 1,
+      "madrasaName": "আল-ফারুক ইসলামিয়া মাদ্রাসা",
+      "nameBn": "test",
+      "phone": "01912343212",
+      "regNo": "2026105",
+      "rollNo": "2",
+      "status": "active",
+      "studentId": "MM1005",
+      "years": [
+        "2026"
+      ],
+      "exams": []
+    }
+  ],
+  "teachers": [
+    {
+      "department": "কিতাব বিভাগ",
+      "designation": "মুহতামিম (অধ্যক্ষ)",
+      "id": 1,
+      "madrasaId": 1,
+      "nameBn": "মাওলানা আব্দুল্লাহ",
+      "phone": "01708038157",
+      "salary": 25000,
+      "status": "active"
+    },
+    {
+      "department": "হিফজ বিভাগ",
+      "designation": "প্রধান হিফজ শিক্ষক",
+      "id": 2,
+      "madrasaId": 1,
+      "nameBn": "হাফেজ ক্বারী ইউসুফ আলী",
+      "phone": "01722334455",
+      "salary": 18000,
+      "status": "active"
+    },
+    {
+      "department": "কিতাব বিভাগ",
+      "designation": "মুহাদ্দিস",
+      "id": 3,
+      "madrasaId": 1,
+      "nameBn": "মুফতি মাহমুদুল হাসান",
+      "phone": "01911223344",
+      "salary": 20000,
+      "status": "active"
+    },
+    {
+      "department": "hifj",
+      "designation": "Muhaddis",
+      "id": 4,
+      "madrasaId": 3,
+      "nameBn": "Teacher",
+      "phone": "01912345679",
+      "salary": 15500,
+      "status": "active"
+    }
+  ],
+  "attendance": [
+    {
+      "classNameBn": "HIFJ",
+      "date": "2026-12-14",
+      "id": 1,
+      "madrasaId": 3,
+      "status": "present",
+      "studentId": "MM1003",
+      "studentName": "Leader1"
+    },
+    {
+      "classNameBn": "HIFJ",
+      "date": "2026-12-14",
+      "id": 2,
+      "madrasaId": 3,
+      "status": "absent",
+      "studentId": "MM1004",
+      "studentName": "Leader2"
+    },
+    {
+      "classNameBn": "মিশকাত জামাত",
+      "date": "2026-12-16",
+      "id": 3,
+      "madrasaId": 1,
+      "status": "present",
+      "studentId": "MM1001",
+      "studentName": "মুহাম্মাদ আব্দুল্লাহ আল-মামুন"
+    },
+    {
+      "classNameBn": "হিফজুল কুরআন (তাকমীল)",
+      "date": "2026-12-16",
+      "id": 4,
+      "madrasaId": 1,
+      "status": "present",
+      "studentId": "MM1002",
+      "studentName": "হাফেজ সাইফুল ইসলাম"
+    },
+    {
+      "classNameBn": "HIFJ",
+      "date": "2026-12-16",
+      "id": 5,
+      "madrasaId": 1,
+      "status": "absent",
+      "studentId": "MM1005",
+      "studentName": "test"
+    }
+  ],
+  "hifzLogs": [
+    {
+      "amukhta": "1 PARA",
+      "date": "2026-12-14",
+      "id": 1,
+      "madrasaId": 3,
+      "paraNo": 25,
+      "remarks": "UTTOM",
+      "sabaq": "SURA BAKARA AYAT 1-5",
+      "sabqi": "SHURUR 10 PAGE",
+      "studentId": "MM1003",
+      "studentName": "Leader1"
+    },
+    {
+      "amukhta": "1 PARA",
+      "date": "2026-12-14",
+      "id": 2,
+      "madrasaId": 3,
+      "paraNo": 15,
+      "remarks": "UTTOM",
+      "sabaq": "SURA",
+      "sabqi": "Sura",
+      "studentId": "MM1004",
+      "studentName": "Leader2"
+    },
+    {
+      "amukhta": "1 PARA",
+      "date": "2026-12-16",
+      "id": 3,
+      "madrasaId": 1,
+      "paraNo": 1,
+      "remarks": "UTTOM",
+      "sabaq": "SURA BAKARA AYAT 1-5",
+      "sabqi": "SHURUR 10 PAGE",
+      "studentId": "MM1001",
+      "studentName": "মুহাম্মাদ আব্দুল্লাহ আল-মামুন"
+    }
+  ],
+  "transactions": [],
+  "notices": [
+    {
+      "body": "ONLY FOR TESTING",
+      "createdAt": "2026-12-16T06:26:35.942Z",
+      "id": 1,
+      "madrasaId": 1,
+      "title": "TEST"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 11,
+      "reviewerName": "মুফতি জাকারিয়া কাসেমী",
+      "institutionName": "মাদ্রাসাে মাদানিয়া মিরপুর",
+      "rating": 5,
+      "comment": "আমাদের মাদ্রাসার ছাত্র উপস্থিতি, কওমি ও আলিয়া বোর্ডের নম্বরপত্র তৈরি এবং হিসাবরক্ষণ এখন অত্যন্ত সহজ হয়ে গেছে। এসএমএস অ্যালার্ট ও স্বয়ংক্রিয় ফি আদায় ব্যবস্থার মাধ্যমে অভিভাবকদের সাথে যোগাযোগ রক্ষা করাও এখন অনেক সহজ।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:58:39.596Z"
+    },
+    {
+      "id": 10,
+      "reviewerName": "মাওলানা লুৎফুর রহমান",
+      "institutionName": "জামিয়া দারুল উলুম উত্তরা",
+      "rating": 5,
+      "comment": "লিডার ম্যানেজমেন্ট সফটওয়্যারের ৩০ পারা হিফজ সবাক ট্র্যাকারটি আমাদের মাদ্রাসার নাযেরা ও হিফজ বিভাগের কাজে অভূতপূর্ব গতি এনে দিয়েছে। মাত্র ৮০০ টাকা থেকে শুরু করে সাশ্রয়ী বার্ষিক মূল্যে এমন অসাধারণ ক্লাউড ইআরপি সত্যিই প্রশংসার দাবিদার।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:58:39.596Z"
+    },
+    {
+      "id": 9,
+      "reviewerName": "মুফতি নাজমুল হাসান",
+      "institutionName": "جامعة القرآن المدنية",
+      "rating": 5,
+      "comment": "বার্ষিক বাজেট অনুযায়ী এর বিভিন্ন মূল্যের প্যাকেজগুলো কওমি মাদ্রাসার জন্য অত্যন্ত উপযোগী। আমাদের হিফজ ও নাযেরা বিভাগের অগ্রগতি এখন এই সফটওয়্যারের মাধ্যমেই নিয়মিত মনিটর করা হয়।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:57:51.318Z"
+    },
+    {
+      "id": 8,
+      "reviewerName": "মাওলানা মাহমুদুল হাসান",
+      "institutionName": "দারুল কুরআন মাদরাসা ও এতিমখানা",
+      "rating": 5,
+      "comment": "অত্যন্ত সহজ ও নির্ভুল একটি সফটওয়্যার। এর কিউআর হাজিরা এবং অভিভাবকের ফোনে তাৎক্ষণিক এসএমএস অ্যালার্ট সার্ভিসটি আমাদের প্রতিষ্ঠানের শৃঙ্খলা অনেক বাড়িয়ে দিয়েছে।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:57:51.318Z"
+    },
+    {
+      "id": 7,
+      "reviewerName": "মুফতি ইব্রাহিম খলিল",
+      "institutionName": "মাদ্রাসাে বাইতুল উলুম",
+      "rating": 5,
+      "comment": "ছাত্রদের হিফজ সাবক ট্র্যাকিং এবং মাসিক হিসাব-নিকাশ এখন এক ক্লিকেই পাওয়া যায়। দামের তুলনায় এই ক্লাউড সফটওয়্যারের কার্যকারিতা আমাদের মাদ্রাসার জন্য আশীর্বাদস্বরূপ।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:57:51.318Z"
+    },
+    {
+      "id": 6,
+      "reviewerName": "মাওলানা রফিকুল ইসলাম",
+      "institutionName": "আল-জামিয়াতুল ইসলামিয়া কাসেমুল উলুম",
+      "rating": 4,
+      "comment": "বেফাক ও কাস্টম মার্কশিট মডিউলটি আমাদের পরীক্ষার ফলাফল প্রস্তুত করার কষ্ট বহুলাংশে কমিয়ে দিয়েছে। সাশ্রয়ী মূল্যে এমন চমৎকার ইআরপি সিস্টেম উপহার দেওয়ার জন্য লিডার ম্যানেজমেন্টকে ধন্যবাদ।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:57:51.318Z"
+    },
+    {
+      "id": 5,
+      "reviewerName": "মুফতি যোবায়ের আহমেদ",
+      "institutionName": "মাদ্রাসাে দারুর রাশাদ",
+      "rating": 5,
+      "comment": "আমাদের মাদ্রাসার কিউআর কোড হাজিরা এবং এসএমএস অ্যালার্ট সিস্টেম অভিভাবকদের সাথে যোগাযোগ অনেক সহজ করে দিয়েছে। সফটওয়্যারটির অ্যাকাউন্টস ও মার্কশিট তৈরির সুবিধা সত্যিই প্রশংসনীয়।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:57:51.318Z"
+    },
+    {
+      "id": 4,
+      "reviewerName": "মাওলানা আব্দুল কুদ্দুস",
+      "institutionName": "জামিয়া ইসলামিয়া দারুল উলুম মাদরাসা",
+      "rating": 5,
+      "comment": "লিডার ম্যানেজমেন্ট সফটওয়্যারের ৩০ পারা হিফজ সবাক ট্র্যাকারটি আমাদের হিফজ বিভাগের কাজে অসামান্য গতি এনেছে। বার্ষিক মাত্র ৮০০ থেকে ৫৫০০ টাকার প্যাকেজে এমন আধুনিক সেবা আলহামদুলিল্লাহ অভাবনীয়।",
+      "isAiGenerated": true,
+      "createdAt": "2026-12-18T14:57:51.318Z"
+    },
+    {
+      "comment": "LEADER MANAGEMENT সফটওয়্যারটি ব্যবহার করে আমাদের প্রতিষ্ঠানের রেজাল্ট, ছবক ও হিসাব-নিকাশ অনেক সহজ ও ডিজিটাল হয়েছে।",
+      "createdAt": "2026-03-10T09:00:00.000Z",
+      "id": 1,
+      "institutionName": "মারকাযুস সালাম আইডিয়াল মাদ্রাসা",
+      "rating": 5,
+      "reviewerName": "মুফতি গোলাম কিবরিয়া বায়েজিদ"
+    },
+    {
+      "comment": "অত্যন্ত সুন্দর ও সুবিন্যস্ত ব্যবস্থাপনা। হিফজ ট্র্যাকার ও অটো এসএমএস ফিচারটি অভিভাবকদের মাঝে দারুণ সাড়া ফেলেছে।",
+      "createdAt": "2026-04-12T14:30:00.000Z",
+      "id": 2,
+      "institutionName": "দারুল কুরআন ক্যাডেট মাদরাসা",
+      "rating": 5,
+      "reviewerName": "মাওলানা মিজানুর রহমান"
+    },
+    {
+      "comment": "এক ক্লিকেই বেফাক ও কাস্টম মার্কশিট তৈরি করা যায় এবং সাপোর্ট টিম খুবই আন্তরিক।",
+      "createdAt": "2026-05-05T11:20:00.000Z",
+      "id": 3,
+      "institutionName": "জামিয়াতুল মাআরিফ আল-ইসলামিয়া",
+      "rating": 5,
+      "reviewerName": "মুফতি সাজ্জাদ হোসাইন"
+    }
+  ],
+  "resellers": [
+    {
+      "createdAt": "2026-02-10T08:00:00.000Z",
+      "district": "ঢাকা",
+      "email": "tariq@leadermanagement.com",
+      "experience": "৫ বছর সফটওয়্যার সেলস অভিজ্ঞতা",
+      "fullName": "মোঃ তারিকুল ইসলাম",
+      "id": 1,
+      "phone": "01711000000",
+      "referralCode": "RMM11XY",
+      "status": "approved"
+    },
+    {
+      "createdAt": "2026-12-15T09:13:51.616Z",
+      "district": "bangladesh",
+      "email": "leader444@gmail.com",
+      "experience": "",
+      "fullName": "leader",
+      "id": 2,
+      "phone": "01912345678",
+      "referralCode": "LDRCDB0",
+      "status": "approved"
+    }
+  ],
+  "leads": [],
+  "contacts": [],
+  "leaveRequests": [],
+  "feeRequests": []
+}

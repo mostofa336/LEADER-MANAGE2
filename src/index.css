@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'DM Sans', 'Hind Siliguri', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f6f4ee;
+    color: #112420;
+  }
+  .dark body {
+    background-color: #061311;
+    color: #f1efe9;
+  }
+  h1, h2, h3, .font-display {
+    font-family: 'Bricolage Grotesque', 'Hind Siliguri', sans-serif;
+    text-wrap: balance;
+  }
+  .font-mono,
+  .tabular-nums {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Architectural Alabaster & Midnight Pine Canvas */
+.glass-canvas,
+.editorial-canvas {
+  background-color: #f6f4ee;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(15, 118, 110, 0.06) 0px, transparent 42%),
+    radial-gradient(at 100% 0%, rgba(180, 83, 9, 0.05) 0px, transparent 36%);
+}
+
+.dark .glass-canvas,
+.dark .editorial-canvas {
+  background-color: #061311;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(20, 184, 166, 0.1) 0px, transparent 44%),
+    radial-gradient(at 100% 100%, rgba(180, 83, 9, 0.08) 0px, transparent 40%);
+}
+
+/* Single-elevation crisp editorial card */
+.glass-surface,
+.editorial-surface {
+  background-color: #ffffff;
+  border: 1px solid #e4e0d5;
+  box-shadow: 0 1px 2px rgba(10, 46, 42, 0.04);
+}
+
+.dark .glass-surface,
+.dark .editorial-surface {
+  background-color: #0c1f1c;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+}
+
+/* Subtle inset control & input surface */
+.glass-subtle,
+.editorial-inset {
+  background-color: #f9f8f4;
+  border: 1px solid #e2ded2;
+}
+
+.dark .glass-subtle,
+.dark .editorial-inset {
+  background-color: #112925;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .glass-canvas,
+  .editorial-canvas,
+  .glass-surface,
+  .editorial-surface,
+  .glass-subtle,
+  .editorial-inset {
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+    border-color: #d6d3c9 !important;
+    color: #112420 !important;
+  }
+}

@@ -1,0 +1,591 @@
+/* LEADER MANAGEMENT — Architectural Ivory, Midnight Pine & Brass Design System */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --primary-color: #0a2e2a;
+  --primary-dark: #061c19;
+  --secondary-color: #b45309;
+  --accent-color: #0f766e;
+  --gold-accent: #d97706;
+  --dark-color: #112420;
+  --slate-muted: #576763;
+  --light-color: #f6f4ee;
+  --border-subtle: #e4e0d5;
+  --gradient-primary: linear-gradient(135deg, #0a2e2a 0%, #0f766e 100%);
+  --gradient-accent: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+  --glass-bg: rgba(255, 255, 255, 0.96);
+  --glass-border: #e4e0d5;
+  --box-shadow: 0 2px 10px rgba(10, 46, 42, 0.04);
+  --box-shadow-hover: 0 10px 26px rgba(10, 46, 42, 0.08);
+}
+
+body {
+  font-family: 'DM Sans', 'Hind Siliguri', sans-serif !important;
+  background-color: #f6f4ee !important;
+  color: #112420 !important;
+}
+
+h1, h2, h3, h4, .hero-title, .section-title, .navbar-brand {
+  font-family: 'Bricolage Grotesque', 'Hind Siliguri', sans-serif !important;
+  letter-spacing: -0.02em;
+}
+
+/* Top Utility Bar */
+.lp-topbar {
+  background: #061c19 !important;
+  color: rgba(246, 244, 238, 0.9) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Architectural Navbar */
+.navbar-glass {
+  background: rgba(246, 244, 238, 0.92) !important;
+  backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid #e4e0d5 !important;
+  box-shadow: none !important;
+}
+
+.navbar-brand {
+  color: #0a2e2a !important;
+}
+
+.navbar-brand span[style*="var(--primary-color)"] {
+  color: #0f766e !important;
+}
+
+.nav-link {
+  color: #364945 !important;
+  font-weight: 500 !important;
+}
+
+.nav-link:hover {
+  color: #0a2e2a !important;
+}
+
+/* Crisp Architectural Buttons (replacing 50px pills) */
+.btn-custom-solid,
+.btn-premium {
+  background: #0a2e2a !important;
+  color: #f6f4ee !important;
+  border: 1px solid #0a2e2a !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.btn-custom-solid:hover,
+.btn-premium:hover {
+  background: #0f766e !important;
+  border-color: #0f766e !important;
+  transform: translateY(-1px);
+  color: #ffffff !important;
+}
+
+.btn-custom-outline {
+  border: 1px solid #c7c1b4 !important;
+  background: #ffffff !important;
+  color: #0a2e2a !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  transition: all 150ms ease !important;
+}
+
+.btn-custom-outline:hover {
+  border-color: #0a2e2a !important;
+  background: #0a2e2a !important;
+  color: #ffffff !important;
+}
+
+/* Promo Offer Strip */
+.lp-promo-offer-section {
+  background: linear-gradient(90deg, #0a2e2a 0%, #11433d 65%, #16564e 100%) !important;
+  border-bottom: 1px solid rgba(217, 119, 6, 0.35) !important;
+}
+
+.lp-promo-discount-badge {
+  background: #d97706 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+}
+
+.lp-promo-cta {
+  background: #f6f4ee !important;
+  color: #0a2e2a !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+}
+
+.lp-promo-cd-box {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 8px !important;
+}
+
+/* Editorial Hero Section */
+.hero {
+  background: #f6f4ee !important;
+  background-image:
+    radial-gradient(at 8% 15%, rgba(15, 118, 110, 0.08) 0px, transparent 48%),
+    radial-gradient(at 92% 20%, rgba(217, 119, 6, 0.08) 0px, transparent 44%) !important;
+  padding-top: 4.5rem !important;
+  padding-bottom: 4.5rem !important;
+}
+
+.hero-grid-pattern {
+  background-image: linear-gradient(to right, rgba(10, 46, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 46, 42, 0.045) 1px, transparent 1px) !important;
+  background-size: 44px 44px !important;
+}
+
+.hero-badge-pill,
+.section-badge {
+  background: #ffffff !important;
+  border: 1px solid #dfdacf !important;
+  color: #0a2e2a !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+}
+
+.hero-title {
+  color: #0a2e2a !important;
+  text-wrap: balance;
+}
+
+.hero-title-highlight {
+  color: #0f766e !important;
+  background: none !important;
+  -webkit-text-fill-color: #0f766e !important;
+}
+
+.hero-offer-banner {
+  background: #fffbeb !important;
+  border: 1px solid #fde68a !important;
+  border-left: 1px solid #fde68a !important;
+  color: #92400e !important;
+  border-radius: 10px !important;
+}
+
+.hero-buttons .btn.rounded-pill {
+  border-radius: 8px !important;
+}
+
+.mockup-wrapper {
+  background: #0a2e2a !important;
+  border: 1px solid #1a4741 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 24px 54px rgba(10, 46, 42, 0.16) !important;
+}
+
+.mockup-header {
+  background: #061c19 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.mockup-url-bar {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #d6e4e1 !important;
+  border-radius: 6px !important;
+}
+
+.hero-float-badge {
+  background: #ffffff !important;
+  border: 1px solid #e4e0d5 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 12px 28px rgba(10, 46, 42, 0.1) !important;
+}
+
+/* Stats Strip */
+.stats-container {
+  background: #ffffff !important;
+  border: 1px solid #e4e0d5 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 16px rgba(10, 46, 42, 0.04) !important;
+}
+
+.stat-number {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-variant-numeric: tabular-nums !important;
+  color: #0a2e2a !important;
+}
+
+.stat-icon {
+  border-radius: 10px !important;
+  background: #f0f6f5 !important;
+  color: #0f766e !important;
+}
+
+/* Section Alternating Backgrounds & Module Cards */
+section#features,
+section#security,
+section#faq {
+  background: #ffffff !important;
+}
+
+section#services,
+section#testimonials,
+section#pricing,
+.pricing-section {
+  background: #f6f4ee !important;
+}
+
+.module-card,
+.why-card,
+.pricing-card,
+.card-emerald,
+.premium-card {
+  background: #ffffff !important;
+  color: #112420 !important;
+  border: 1.5px solid #d5cfc2 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 16px rgba(10, 46, 42, 0.05) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease !important;
+}
+
+.module-card:hover,
+.why-card:hover,
+.pricing-card:hover {
+  border-color: #0f766e !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 10px 24px rgba(10, 46, 42, 0.09) !important;
+}
+
+.module-icon-box,
+.why-icon-circle {
+  background: #eef6f4 !important;
+  color: #0f766e !important;
+  border-radius: 10px !important;
+}
+
+.module-num-pill {
+  font-family: 'JetBrains Mono', monospace !important;
+  background: #f6f4ee !important;
+  color: #576763 !important;
+  border: 1px solid #e4e0d5 !important;
+  border-radius: 6px !important;
+}
+
+/* Pricing Cards & Featured Midnight Pine Contrast */
+.pricing-card .pricing-header {
+  border-bottom: 1px solid #eae6dc !important;
+}
+
+.pricing-card .pricing-title,
+.pricing-card .pricing-price {
+  color: #0a2e2a !important;
+}
+
+.pricing-card .pricing-price {
+  font-family: 'JetBrains Mono', 'Hind Siliguri', monospace !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+.pricing-card .pricing-price span {
+  color: #576763 !important;
+}
+
+.pricing-card .pricing-features li {
+  color: #233b35 !important;
+}
+
+.pricing-card .pricing-features li i {
+  color: #0f766e !important;
+}
+
+.pricing-card .free-price-note {
+  color: #0f766e !important;
+}
+
+.pricing-card.popular,
+.pricing-card.featured {
+  border: 2px solid #0a2e2a !important;
+  background: #fcfbf8 !important;
+}
+
+.pricing-card.premium {
+  background: linear-gradient(155deg, #061c19 0%, #0a2e2a 58%, #0f4c45 100%) !important;
+  color: #f6f4ee !important;
+  border: 2px solid #d97706 !important;
+  box-shadow: 0 18px 40px rgba(6, 28, 25, 0.24) !important;
+}
+
+.pricing-card.premium .pricing-header {
+  border-bottom-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+.pricing-card.premium .pricing-title,
+.pricing-card.premium .pricing-title span,
+.pricing-card.premium .pricing-price {
+  color: #ffffff !important;
+}
+
+.pricing-card.premium .pricing-price span,
+.pricing-card.premium .text-light,
+.pricing-card.premium .text-white-50,
+.pricing-card.premium .toggle-chevron {
+  color: rgba(246, 244, 238, 0.85) !important;
+}
+
+.pricing-card.premium .pricing-features li {
+  color: #f6f4ee !important;
+}
+
+.pricing-card.premium .pricing-features li i {
+  color: #fde68a !important;
+}
+
+.pricing-card.premium .free-price-note {
+  color: #fde68a !important;
+}
+
+.pricing-popular-ribbon {
+  background: #b45309 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(253, 230, 138, 0.45) !important;
+  border-radius: 6px !important;
+}
+
+.pricing-cta {
+  border-radius: 8px !important;
+  background: #0a2e2a !important;
+  color: #f6f4ee !important;
+  border: 1px solid #0a2e2a !important;
+  font-weight: 700 !important;
+}
+
+.pricing-cta:hover {
+  background: #0f766e !important;
+  border-color: #0f766e !important;
+  color: #ffffff !important;
+}
+
+.pricing-card.premium .pricing-cta {
+  background: #f6f4ee !important;
+  color: #0a2e2a !important;
+  border-color: #f6f4ee !important;
+}
+
+.pricing-card.premium .pricing-cta:hover {
+  background: #fde68a !important;
+  border-color: #fde68a !important;
+  color: #061c19 !important;
+}
+
+/* Footer: Deep Midnight Pine replacing old green/crimson */
+.footer,
+.bg-premium-footer {
+  background: #061c19 !important;
+  color: #cbd5d2 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 0 !important;
+}
+
+.footer-title {
+  color: #f6f4ee !important;
+}
+
+.footer-links a:hover {
+  color: #fbbf24 !important;
+}
+
+.social-btn,
+.social-icon {
+  border-radius: 8px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.social-btn:hover,
+.social-icon:hover {
+  background: #0f766e !important;
+  color: #ffffff !important;
+}
+
+/* Floating WhatsApp & AI Chat Widget */
+.ai-chat-bubble {
+  background: #0a2e2a !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 10px 28px rgba(10, 46, 42, 0.25) !important;
+}
+
+.ai-chat-panel {
+  border: 1px solid #e4e0d5 !important;
+  border-radius: 14px !important;
+}
+
+.ai-chat-header {
+  background: #0a2e2a !important;
+}
+
+.quick-btn {
+  border-radius: 8px !important;
+  background: #f6f4ee !important;
+  border-color: #dfdacf !important;
+  color: #0a2e2a !important;
+}
+
+/* Result & Signup Pages */
+.page-hero,
+.signup-hero {
+  background: linear-gradient(135deg, #061c19 0%, #0a2e2a 55%, #0f766e 100%) !important;
+  color: #f6f4ee !important;
+  border-radius: 14px !important;
+  border: 1px solid rgba(217, 119, 6, 0.25) !important;
+}
+
+.page-hero {
+  border-radius: 0 !important;
+}
+
+.signup-hero .hero-title,
+.signup-hero h1 {
+  color: #ffffff !important;
+}
+
+.signup-hero p {
+  color: rgba(246, 244, 238, 0.8) !important;
+}
+
+.signup-hero-badge,
+.step-chip {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #f6f4ee !important;
+  border-radius: 8px !important;
+}
+
+.step-chip.step-active {
+  background: #b45309 !important;
+  border-color: #d97706 !important;
+  color: #ffffff !important;
+}
+
+.form-section {
+  background: #ffffff !important;
+  border: 1px solid #e4e0d5 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 2px 10px rgba(10, 46, 42, 0.04) !important;
+}
+
+.form-section-title .icon-box {
+  background: #eef6f4 !important;
+  color: #0f766e !important;
+  border-radius: 8px !important;
+}
+
+.section-step-tag {
+  font-family: 'JetBrains Mono', monospace !important;
+  background: #f6f4ee !important;
+  color: #0a2e2a !important;
+  border: 1px solid #e4e0d5 !important;
+  border-radius: 6px !important;
+}
+
+.top-bar {
+  background: #0a2e2a !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.topbar-icon-btn,
+.topbar-logout-btn {
+  border-radius: 8px !important;
+}
+
+.form-control,
+.form-select {
+  border-color: #dcd7cb !important;
+  border-radius: 8px !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0f766e !important;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15) !important;
+}
+
+/* Signup Package Selection Cards & Secondary Page Cards */
+.pkg-select-card {
+  background: #faf9f5 !important;
+  border: 1.5px solid #d5cfc2 !important;
+  color: #112420 !important;
+  border-radius: 14px !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.pkg-select-card.selected {
+  background: #eef6f4 !important;
+  border: 2px solid #0a2e2a !important;
+  box-shadow: 0 12px 28px rgba(10, 46, 42, 0.12) !important;
+}
+
+.pkg-select-card .pkg-card-title {
+  color: #0a2e2a !important;
+}
+
+.pkg-select-card .pkg-price-box {
+  background: #ffffff !important;
+  border: 1px solid #dfdacf !important;
+  border-radius: 10px !important;
+}
+
+.pkg-select-card .pkg-price-main {
+  color: #0a2e2a !important;
+  font-family: 'JetBrains Mono', 'Hind Siliguri', monospace !important;
+}
+
+.pkg-select-card .pkg-limit-list li {
+  color: #233b35 !important;
+}
+
+.pkg-select-card .pkg-select-btn {
+  background: #ffffff !important;
+  color: #0a2e2a !important;
+  border: 1.5px solid #c7c1b4 !important;
+  border-radius: 8px !important;
+}
+
+.pkg-select-card.selected .pkg-select-btn {
+  background: #0a2e2a !important;
+  color: #ffffff !important;
+  border-color: #0a2e2a !important;
+}
+
+.card-emerald {
+  background: #ffffff !important;
+  color: #112420 !important;
+  border: 1.5px solid #d5cfc2 !important;
+}
+
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+@media (max-width: 767.98px) {
+  .hero {
+    padding-top: 2.75rem !important;
+    padding-bottom: 3rem !important;
+  }
+  .pricing-section {
+    padding: 48px 0 !important;
+  }
+  #pricing .row,
+  #packageCardsGrid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  .pricing-card {
+    padding: 24px 18px !important;
+  }
+  .pricing-price {
+    font-size: 2.25rem !important;
+  }
+  .pkg-select-card {
+    padding: 1.2rem 1rem !important;
+  }
+}
